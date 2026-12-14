@@ -1,0 +1,16 @@
+# environment (rebuilt from uv.lock with `uv sync`)
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter autosave checkpoints
+.ipynb_checkpoints/
+
+# secrets / OS junk
+.env
+.DS_Store
+
+# large artifacts from later lectures (datasets, model weights)
+*.pt
+*.pth
+data/
