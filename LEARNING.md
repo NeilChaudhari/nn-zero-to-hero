@@ -30,12 +30,17 @@ Budget: $0 target (all local)     Spent this month: $0.00
 ## Builder's lessons
 - Never trust bare `python3`/`pip`: check which interpreter you're actually using (`which python3`). Here it was PlatformIO's private Python.
 - A lockfile + `.gitignore`d venv = the environment is code, not a folder you copy around.
+- Renaming/moving a project breaks its venv (absolute paths inside). Fix: `rm -rf .venv && uv sync`.
+- VS Code only auto-finds `.venv` inside the opened workspace folder; `.vscode/settings.json` pins it.
 
 ## Concepts learned
 - Kernel: the Python process that runs notebook cells; it must be the project's `.venv` or imports fail.
 
 ## Spend log
 - 2026-12-14: setup - $0.00
+
+## Debug log
+- 2026-12-15: `No module named 'matplotlib'` -> notebook was on conda `base` kernel, and folder rename (micrograd -> karpathy) broke .venv. Rebuilt venv, pinned interpreter, selected `.venv` kernel.
 
 ## Open questions
 - Commit notebook outputs (nice rendering on GitHub) or strip them (cleaner diffs)? Currently: keep outputs.
