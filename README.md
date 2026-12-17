@@ -5,6 +5,7 @@ Coding along with Andrej Karpathy's [Zero to Hero](https://karpathy.ai/zero-to-h
 | # | Lecture | Folder |
 |---|---------|--------|
 | 1 | [micrograd: intro to neural nets & backprop](https://www.youtube.com/watch?v=VMj-3S1tku0) | `01_micrograd/` |
+| 2 | [makemore part 1: bigram language model](https://www.youtube.com/watch?v=PaCmpygFfXo) | `02_makemore/` |
 
 ## Setup
 ```bash

@@ -1,18 +1,21 @@
 # Neural Networks: Zero to Hero
 Goal: rebuild every Zero-to-Hero lecture by coding along, understanding each piece.
-Done looks like (v1): micrograd built from scratch, trains a tiny MLP, gradients match PyTorch.
+Done looks like (v1, done): micrograd built from scratch, trains a tiny MLP, gradients match PyTorch.
+Done looks like (v2): bigram model built two ways (counts and a neural net) that reach the same loss and sample name-like strings.
 Budget: $0 target (all local)     Spent this month: $0.00
 
 ## Plan
 - [x] 0. Environment (uv + VS Code Jupyter) and public GitHub repo
-- [ ] 1. micrograd: derivatives numerically, the `Value` class, drawing the graph  <- next
-- [ ] 2. micrograd: backprop by hand, then automatic `backward()` via topological sort
-- [ ] 3. micrograd: Neuron / Layer / MLP, loss, training loop; check against PyTorch
-- [ ] 4. makemore 1: bigram character model
-- [ ] 5+. makemore MLP, activations & BatchNorm, backprop ninja, WaveNet, GPT, tokenizer
+- [x] 1. micrograd: derivatives numerically, the `Value` class, drawing the graph
+- [x] 2. micrograd: backprop by hand, then automatic `backward()` via topological sort
+- [x] 3. micrograd: Neuron / Layer / MLP, loss, training loop; check against PyTorch
+- [ ] 4. makemore 1: load `names.txt`, count bigrams (dict, then a 27x27 tensor `N`), plot `N`  <- next
+- [ ] 5. makemore 1: sample names from the counts; measure quality with average negative log-likelihood; add smoothing
+- [ ] 6. makemore 1: same bigram as a neural net (one-hot -> `W` -> softmax), train by gradient descent, match the count model's loss
+- [ ] 7+. makemore MLP, activations & BatchNorm, backprop ninja, WaveNet, GPT, tokenizer
 
 ## Skill map
-    Project: zero-to-hero      milestone 0/5      spend: $0 / $0
+    Project: zero-to-hero      milestone 4/7      spend: $0 / $0
     -----------------------------------------------------------------
     Reproducibility          [████░░░░░░]  2/5  <- current focus
     Models & cost            [██░░░░░░░░]  1/5
@@ -26,6 +29,7 @@ Budget: $0 target (all local)     Spent this month: $0.00
 - 2026-12-14: Editor. Options: VS Code Jupyter, JupyterLab. Chose VS Code: one editor for notebooks + .py + Claude Code.
 - 2026-12-14: Scope. Whole Zero-to-Hero series in one repo, one folder per lecture, one shared env (torch included up front).
 - 2026-12-14: Python 3.12 pinned (newest version with solid torch support).
+- 2026-12-17: makemore goes in the same repo as `02_makemore/`, same env (torch, matplotlib already pinned). `names.txt` is committed next to the notebook (~230 KB) so the notebook runs after a clone.
 
 ## Builder's lessons
 - Never trust bare `python3`/`pip`: check which interpreter you're actually using (`which python3`). Here it was PlatformIO's private Python.
