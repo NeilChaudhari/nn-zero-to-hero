@@ -13,3 +13,7 @@ uv sync                      # creates .venv with pinned versions
 brew install graphviz        # system binary for drawing computation graphs
 ```
 Open a notebook in VS Code and pick the `.venv` kernel.
+
+## Working offline
+Videos, Karpathy's reference repos, datasets, papers and cached GPT-2 weights live in `offline/` (gitignored, local only).
+See [`offline/README.md`](offline/README.md) for which video, notebook and dataset goes with each lecture, and fixes for offline problems.

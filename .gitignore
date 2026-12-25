@@ -14,3 +14,6 @@ __pycache__/
 *.pt
 *.pth
 data/
+
+# offline course materials (videos, cloned repos, model caches) — never commit
+offline/
