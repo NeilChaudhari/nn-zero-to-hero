@@ -7,6 +7,7 @@ Coding along with Andrej Karpathy's [Zero to Hero](https://karpathy.ai/zero-to-h
 | 1 | [micrograd: intro to neural nets & backprop](https://www.youtube.com/watch?v=VMj-3S1tku0) | `01_micrograd/` |
 | 2 | [makemore part 1: bigram language model](https://www.youtube.com/watch?v=PaCmpygFfXo) | `02_makemore/` |
 | 3 | [makemore part 2: MLP](https://www.youtube.com/watch?v=TCH_1BHY58I) | `03_makemore_mlp/` |
+| 4 | [makemore part 3: activations & gradients, BatchNorm](https://www.youtube.com/watch?v=P6sfmUTpUmc) | `04_makemore_batchnorm/` |
 
 ## Setup
 ```bash
